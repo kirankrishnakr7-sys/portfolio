@@ -27,7 +27,7 @@ var PROJECTS = [
     github: "https://github.com/kirankrishnakr7-sys/salesforce-dynamic-search-filter-builder"
   },
   {
-    title: "Google Forms → Salesforce HRMS Integration (PoC)",
+    title: "Google Forms → Salesforce HRMS Integration",
     summary: "An event-driven integration that captures job applications through Google Forms, creates or updates Candidate records in Salesforce, creates linked Job Application records, and uploads applicant resumes to Salesforce Files. Includes OAuth authentication, duplicate application prevention, and integration status tracking.",
     tech: [
       "Google Apps Script",
