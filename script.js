@@ -1,3 +1,41 @@
+var PROJECTS = [
+  {
+    title: "Salesforce Dynamic Search Filter Builder",
+    summary: "A reusable Lightning Web Component for building configurable record search and filtering, with dynamic object and field selection.",
+    tech: ["LWC", "Apex", "JavaScript"],
+    github: "https://github.com/kirankrishnakr7-sys/salesforce-dynamic-search-filter-builder"
+  },
+  {
+    title: "Google Forms → Salesforce HRMS Integration (PoC)",
+    summary: "Captures job applications from Google Forms, creates or updates Candidate records, creates a Job Application and uploads the resume to Salesforce Files.",
+    tech: ["Apps Script", "Salesforce REST API", "OAuth 2.0"],
+    github: "https://github.com/kirankrishnakr7-sys/Google-forms-salesforce-hrms-integration-poc"
+  }
+];
+
+(function(){
+  var grid = document.getElementById("projectGrid");
+  function add(parent, tag, cls, text){ var el = document.createElement(tag); if (cls) el.className = cls; if (text) el.textContent = text; parent.appendChild(el); return el; }
+  PROJECTS.forEach(function(p){
+    var card = add(grid, "article", "cert-card project-card");
+    add(card, "h3", "cert-name", p.title);
+    add(card, "p", "", p.summary);
+    var tags = add(card, "div", "tl-tech");
+    p.tech.forEach(function(t){ add(tags, "span", "", t); });
+    var a = add(card, "a", "btn", "View on GitHub ↗"); a.href = p.github; a.target = "_blank"; a.rel = "noopener noreferrer";
+  });
+  var dlg = document.getElementById("certDialog");
+  if (!dlg.showModal) return;
+  document.querySelectorAll(".cert-img").forEach(function(a){
+    a.addEventListener("click", function(e){
+      e.preventDefault();
+      var img = dlg.querySelector("img"); img.src = a.href; img.alt = a.querySelector("img").alt;
+      dlg.showModal();
+    });
+  });
+  dlg.addEventListener("click", function(e){ if (e.target.tagName !== "IMG") dlg.close(); });
+})();
+
 (function(){
   "use strict";
   var reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
