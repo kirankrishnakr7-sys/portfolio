@@ -1,14 +1,41 @@
 var PROJECTS = [
   {
+    title: "SmartCase AI – Intelligent Salesforce Case Management",
+    summary: "An AI-powered Salesforce case management solution that analyzes customer support cases using Prompt Builder, retrieves relevant Knowledge Articles and historical case resolutions, and generates context-aware customer email drafts. Includes automated case and reply processing, human review, and a custom Lightning Web Component email composer.",
+    tech: [
+      "Salesforce AI",
+      "Prompt Builder",
+      "Apex",
+      "LWC",
+      "Salesforce Flows",
+      "Salesforce Knowledge",
+      "Gmail API",
+      "OAuth 2.0"
+    ],
+    github: "https://github.com/kirankrishnakr7-sys/smartcase-ai-salesforce-case-management"
+  },
+  {
     title: "Salesforce Dynamic Search Filter Builder",
-    summary: "A reusable Lightning Web Component for building configurable record search and filtering, with dynamic object and field selection.",
-    tech: ["LWC", "Apex", "JavaScript"],
+    summary: "A reusable Lightning Web Component for dynamically searching and filtering Salesforce records, featuring configurable object and field selection, dynamic filter conditions, and customizable result displays.",
+    tech: [
+      "LWC",
+      "Apex",
+      "JavaScript",
+      "SOQL",
+      "Salesforce Schema"
+    ],
     github: "https://github.com/kirankrishnakr7-sys/salesforce-dynamic-search-filter-builder"
   },
   {
     title: "Google Forms → Salesforce HRMS Integration (PoC)",
-    summary: "Captures job applications from Google Forms, creates or updates Candidate records, creates a Job Application and uploads the resume to Salesforce Files.",
-    tech: ["Apps Script", "Salesforce REST API", "OAuth 2.0"],
+    summary: "An event-driven integration that captures job applications through Google Forms, creates or updates Candidate records in Salesforce, creates linked Job Application records, and uploads applicant resumes to Salesforce Files. Includes OAuth authentication, duplicate application prevention, and integration status tracking.",
+    tech: [
+      "Google Apps Script",
+      "Salesforce REST API",
+      "OAuth 2.0",
+      "Google Forms",
+      "Salesforce Files"
+    ],
     github: "https://github.com/kirankrishnakr7-sys/Google-forms-salesforce-hrms-integration-poc"
   }
 ];
